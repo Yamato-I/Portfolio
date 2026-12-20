@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yamato Irie&#39;s Portfolio</title>
+<meta name="claude:search" content="Yamato Irie's portfolio website with Home, Projects, Coursework and Hobbies pages. It shows biomedical engineering research and coursework with quick links to each item, in a simple, clean layout.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#000;--mute:#444;--line:#ddd;--soft:#f5f5f5;--acc:#000}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1e23;--fg:#d9dde3;--mute:#9ea6b0;--line:#333942;--soft:#23272e;--acc:#93bde6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--acc)}h1,h2,h3{line-height:1.25}h1{margin:0 0 8px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+header b a{color:var(--fg);text-decoration:none}
+nav{display:flex;gap:20px}nav a{text-decoration:none;color:var(--mute)}
+nav a[aria-current]{color:var(--fg);box-shadow:0 2px 0 var(--acc)}
+main{padding-top:40px;padding-bottom:60px}
+.page[hidden]{display:none}
+.hero{display:flex;flex-wrap:wrap;gap:32px;align-items:center}
+.photo{width:200px;height:200px;border-radius:50%;background:var(--soft);border:2px dashed var(--line);display:grid;place-items:center;color:var(--mute);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.hero div:last-child{flex:1;min-width:260px}
+.toc{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:20px 0 8px;list-style:none}
+.toc a{display:block;padding:6px 14px;border:1px solid var(--line);border-radius:20px;text-decoration:none}
+article{border-top:3px solid var(--fg);padding:28px 0 40px;scroll-margin-top:calc(var(--hh,60px) + var(--th,60px))}
+article h2{margin:0 0 6px;font-size:2rem}
+.page>.toc{position:sticky;top:var(--hh,60px);z-index:1;background:var(--bg);flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;margin:8px 0 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.meta{color:var(--mute);margin:0 0 10px;font-size:.9rem}
+.todo{background:var(--soft);border-left:3px solid var(--acc);padding:8px 12px;color:var(--mute)}
+figure{margin:16px 0}figure img{display:block;width:100%;height:auto;border-radius:6px}figcaption{color:var(--mute);font-size:.9rem;margin-top:6px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:start}.shots figure{margin:0}.shots img{aspect-ratio:3/4;object-fit:cover}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;margin-top:16px}.gallery img{display:block;width:100%;height:auto;border-radius:6px}
+.gallery img:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}.gallery img:last-child:nth-child(odd){width:100%}}
+.climb video{display:block;width:100%;max-width:360px;max-height:80vh;margin:0 auto;border-radius:6px}
+.amv video{display:block;width:100%;height:auto;border-radius:6px}
+#home:not([hidden]){padding:20px 0 28px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;padding:20px 0}
+</style>
+<header><div class="wrap">
+<b><a href="#home">Yamato Irie's Portfolio</a></b>
+<nav><a href="#home">Home</a><a href="#projects">Projects</a><a href="#assignments">Coursework</a><a href="#hobbies">Hobbies</a></nav>
+</div></header>
+<main class="wrap">
+
+<section class="page" id="home">
+<div class="hero">
+<div class="photo" style="border:1px solid var(--line)"><img src="img/profile.jpg" alt="Portrait of Yamato Irie"></div>
+<div>
+<h1>Hi, I'm Yamato Irie.</h1>
+<p>I am a master's student in BME at the University of Southern California.</p>
+<p>I am seeking an opportunity in the medical device industry. I'd like to join a motivated team with a common goal of building devices that improve people's everyday lives.</p>
+<p>This site collects my research projects, coursework and a few things I enjoy outside the lab.</p>
+<ul class="toc"><li><a href="#projects">View my projects</a></li><li><a href="#assignments">View coursework</a></li></ul>
+<p style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:16px 0 0">
+<a href="mailto:yamatoirie@gmail.com" aria-label="Email Yamato" title="yamatoirie@gmail.com" style="font-size:1.6rem;line-height:1" onclick="document.getElementById('email-text').hidden=false"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/in/yamatoirie/" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn" style="font-size:1.6rem;line-height:1"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+<span id="email-text" hidden style="color:var(--mute);user-select:all">yamatoirie@gmail.com</span>
+</p>
+</div></div>
+</section>
+
+<section class="page" id="projects">
+<h1>Projects</h1>
+<ul class="toc">
+<li><a href="#projects-mri">MRI Lab</a></li><li><a href="#projects-hebbs">Brain Informatics Lab</a></li><li><a href="#projects-frailty">Frailty Research</a></li><li><a href="#projects-registration">Brain Registration</a></li>
+</ul>
+<article id="projects-mri"><h2>Mobile MRI for On-Site Joint Imaging</h2>
+<p class="meta">MRI Laboratory, University of Tsukuba · August 2023 – July 2025</p>
+<p><a href="docs/terada-thesis.pdf" target="_blank" rel="noopener">Graduation Thesis Paper</a></p>
+<h3>Problem</h3>
+<p>After an injury, patients have to be transported to a dedicated facility to be diagnosed with MRI.</p>
+<h3>Solution</h3>
+<p>A mobile MRI allows scans to be performed on-site, reducing the time and effort needed to transport the patient. The U-shaped magnet available in the laboratory has an open shape that is well suited to scanning the knee, supporting diagnosis of conditions such as osteoarthritis.</p>
+<h3>Approach</h3>
+<ul>
+<li>Build an RF coil matched to the magnet's resonant frequency</li>
+<li>Design gradient coils for spatial encoding</li>
+<li>Design dedicated pulse sequences for scanning different samples</li>
+</ul>
+<div class="shots">
+<figure><img src="img/mri-magnet.jpg" alt="U-shaped magnet assembly mounted on a wheeled wooden platform"><figcaption>U-shaped magnet assembly on a mobile cart</figcaption></figure>
+<figure><img src="img/mri-coil.jpg" alt="Copper solenoid coil beside an open brass shield box"><figcaption>RF coil and brass shield box</figcaption></figure>
+<figure><img src="img/mri-tuning.jpg" alt="Three capacitors soldered with copper wire on a brass plate next to the coil"><figcaption>RF coil tuning and matching circuit</figcaption></figure>
+</div>
+<h3>Results</h3>
+<ul>
+<li>Successfully imaged an apple, clearly showing the core, cusp and seeds.
+<figure><img src="img/mri-scans.jpg" alt="Two spin-echo MRI scans, one showing a star-shaped core and one showing the indented outline of the fruit"><figcaption>2D spin-echo scans of an apple</figcaption></figure></li>
+<li>Signal-to-noise ratio (SNR) was too low to image the elbow or knee, with constant subject movement a factor. Shimming is likely needed to improve the magnet's field homogeneity.</li>
+</ul></article>
+<article id="projects-hebbs"><h2>Brain Informatics Lab</h2>
+<p class="meta">HEBBS Laboratory, University of Tsukuba · August 2023 – July 2025</p>
+<p><a href="docs/izawa-thesis.pdf" target="_blank" rel="noopener">Graduation Thesis Paper</a></p>
+<h3>Problem</h3>
+<p>Adjusting motor control based on error alone is difficult because of the variability in the motor space.</p>
+<h3>Experiment</h3>
+<p>Subjects control a cursor using only their muscle activity, read by 9 EMG sensors on the arm, chest and back. Vibration motors next to the sensors act as hints, guiding participants on which muscles to use.</p>
+<figure><img src="img/hebbs-setup.png" alt="Cursor task sequence, a motor and EMG sensor on a forearm, and the monitor with force handle"><figcaption>Experimental setup</figcaption></figure>
+<h3>Simulation</h3>
+<p>Implemented direct inverse learning signals that act as the vibration hints.</p>
+<figure><img src="img/hebbs-model.png" alt="Block diagram: a hint generator supplies vibration hints, and the error against the motor command trains the inverse model"><figcaption>Direct inverse learning with vibration hints</figcaption></figure>
+<h3>Results</h3>
+<p>In the inverse-model-only simulations, training on vibration hints improved performance: the trained model had a lower average test cost than the untrained model in 15 of 20 runs.</p>
+<p class="meta"><em>Note: updated after thesis submission. This result differs from the one reported in the thesis.</em></p>
+<figure><img src="img/hebbs-results.png" alt="Line chart of average test cost over 20 simulations for trained and untrained inverse models"><figcaption>Inverse model only: test cost, trained vs. untrained (lower is better)</figcaption></figure>
+<p><b>Skills:</b> Deep learning, EMG signals, human subject experiments, participant recruiting</p></article>
+<article id="projects-frailty"><h2>Frailty Research</h2>
+<p class="meta">University of Southern California · Group project</p>
+<p><b>My role:</b></p>
+<ul>
+<li>Preprocessed data</li>
+<li>Ran OpenSim simulations to output ground reaction force (GRF) and joint torques, and performed muscle analysis</li>
+<li>Created markers for the joints being analyzed</li>
+<li>Guided groupmates through the steps of running the OpenSim simulations</li>
+</ul>
+<p><a href="docs/frailty-abstract.pdf" target="_blank" rel="noopener">Group Abstract (PDF)</a> · Accepted to the World Congress of Biomechanics (WCB)</p>
+<h3>Problem</h3>
+<p>Clinical measures of frailty focus on declining physiology and mobility but often lack neuromechanical detail. Stair ascent difficulty is an early sign of functional decline in older adults, so it may be a sensitive early detector of frailty.</p>
+<h3>Approach</h3>
+<ul>
+<li>Applied published stair-ascent kinematics to a normative adult OpenSim lower-limb model.</li>
+<li>Used Feasibility Theory to compute the feasible force set (FFS) of the leading leg through the climbing cycle, treating each step as quasi-static.</li>
+<li>Measured frailty as the distance from the required ground-reaction force (GRF) to the edge of the FFS. If the required GRF falls outside it, the climb is infeasible.</li>
+<li>The group ran Monte Carlo simulations that weaken individual muscles.</li>
+</ul>
+<figure><img src="img/frailty-pipeline-v2.jpg" alt="Analysis pipeline: file loading and preprocessing feed joint angles, a forward kinematic chain and inverse dynamics torques; user-selected muscles give moment arms and joint torque generators, which with maximum force feed Minkowski sums and Monte Carlo sampling to build convex hulls of feasible torque and force, compared with task demand"><figcaption>Analysis pipeline: preprocessing to graphic user interface of feasible force sets</figcaption></figure>
+<figure><img src="img/frailty-ascent.gif" alt="Animation of left leg kinematics during stair ascent beside the changing 3D feasible torque set"><figcaption>GUI for leg kinematics and feasible torque set during stair ascent</figcaption></figure>
+<h3>Results</h3>
+<ul>
+<li>The shape and size of the FFS change across the ascent cycle, and some muscles are particularly critical.</li>
+<li>A modest 10–20% loss of plantar flexor strength shrank the vertical component below the required GRF in certain phases, causing failure.</li>
+</ul>
+<figure><img src="img/frailty-muscles.png" alt="Feasible torque and force sets compared across different selections of active muscles"><figcaption>Feasible torque and force sets with different muscles active</figcaption></figure>
+<h3>Significance</h3>
+<p>Comparing feasible mechanical output with task demands can identify the muscles and gait phases most vulnerable to sarcopenia, and offers measurable thresholds to guide strengthening programs for older adults.</p>
+<p><b>Skills:</b> Musculoskeletal modeling (OpenSim), biomechanics, data preprocessing, knowledge transfer</p></article>
+<article id="projects-registration"><h2>Brain Registration</h2>
+<p class="meta">Yang Bioacoustic Laboratory, University of Southern California · November 2025 – Present</p>
+<h3>Problem</h3>
+<p>Functional ultrasound images (fUSi) have to be automatically registered to the Allen Mouse Brain Atlas for an online brain-computer interface.</p>
+<h3>Solution</h3>
+<p>Use correlation mapping of extracted features between already-registered VesSAP images and unregistered fUSi.</p>
+<figure><img src="img/reg-pipeline.png" alt="Offline pipeline: extract VesSAP slices, mask fUS vessels, correlation mapping, then brain region overlay"><figcaption>Offline registration pipeline</figcaption></figure>
+<h3>Progress</h3>
+<ul>
+<li>Created an edge detection algorithm that eliminates the background and isolates major vessels in fUSi.</li>
+<li>Extracted VesSAP images with thresholded vessels.</li>
+</ul>
+<figure><img src="img/reg-preprocess.png" alt="Flowchart from loading a file through normalization, vessel threshold, background subtraction and intensity mask to Canny edge detection, with code excerpts"><figcaption>fUS vessel extraction steps (MATLAB)</figcaption></figure>
+<figure><img src="img/reg-viewer.png" alt="Viewer showing major vessels highlighted in red over a fUS image, with adjustment sliders"><figcaption>fUS viewer with major vessels highlighted</figcaption></figure>
+<p><b>Skills:</b> Image processing, ultrasound theory</p></article>
+</section>
+
+<section class="page" id="assignments">
+<h1>Coursework</h1>
+<ul class="toc"><li><a href="#assignments-ee608">EE608 Review Paper</a></li><li><a href="#assignments-bci">BCI Lab</a></li><li><a href="#assignments-lfp">LFP and Polyspike Detection</a></li><li><a href="#assignments-alzheimers">Neurovascular Impairment in Alzheimer’s</a></li><li><a href="#assignments-glucose">Glucose-Insulin Model</a></li></ul>
+<article id="assignments-ee608"><h2>Review of Versatile Brain-Computer Interfaces</h2>
+<p class="meta">EE608 Wearable Technology · Review paper · November 2026</p>
+<p>A review of brain-computer interfaces designed to work across different subjects, sessions and tasks.</p>
+<p><a href="docs/ee608-term-paper-v5.pdf" target="_blank" rel="noopener">Term Paper (PDF)</a></p></article>
+<article id="assignments-bci"><h2>Brain Computer Interface Lab</h2>
+<p class="meta">BME403 Physiological Systems · November 2025</p>
+<p>Used OpenVibe software to decode bidirectional movements on BCIs provided by Wearable Sensing.</p>
+<p><a href="docs/bme403-bci-lab.pdf" target="_blank" rel="noopener">Lab Report (PDF)</a></p></article>
+<article id="assignments-lfp"><h2>LFP Analysis of Rat Cortex Recordings and Polyspike Activity Detection</h2>
+<p class="meta">BME575 Computational Neural Engineering · April 2026</p>
+<p>Analyzed local field potential (LFP) recordings from rat cortex using current source density and spectral analysis, then classified poly population spikes with an RBF-kernel support vector machine.</p>
+<p><b>Result:</b> ROC-AUC 0.983 and average precision 0.797 on an imbalanced dataset.</p>
+<p><a href="docs/bme575-lfp.pdf" target="_blank" rel="noopener">Lab Report (PDF)</a> (submission used as a sample solution for the class)</p></article>
+<article id="assignments-alzheimers"><h2>Identifying Drivers of Neurovascular Impairment in Alzheimer’s Disease</h2>
+<p class="meta">BME575 Computational Neural Engineering · NIH-style research proposal · April 2026</p>
+<p>Proposes a mechanistic model of neurovascular decoupling as an early biomarker for Alzheimer's disease, combining functional ultrasound (blood volume) and Neuropixels (spike) recordings in 5xFAD and wild-type mice, with SVM classification for validation. This is a proposed study; no data has been collected.</p>
+<p><a href="docs/bme575-proposal-v2.pdf" target="_blank" rel="noopener">Research Proposal (PDF)</a></p></article>
+<article id="assignments-glucose"><h2>Glucose-Insulin Model Using Simulink</h2>
+<p class="meta">BME511 Physiological Control Systems · Team project · November 2026</p>
+<p>Modeled glucose-insulin dynamics in Simulink, comparing a normal case with a case of reduced insulin response (D1), including an oral glucose tolerance test, and simulating an insulin pump.</p>
+<p><b>Result:</b> Steady-state glucose rose from about 0.81 mg/mL (normal) to 1.29 mg/mL (D1). The insulin pump simulation held it at about 0.81 mg/mL.</p>
+<p><a href="docs/bme511-glucose-insulin.pdf" target="_blank" rel="noopener">Project Report (PDF)</a></p></article>
+</section>
+
+<section class="page" id="hobbies">
+<h1>Hobbies</h1>
+<article><h2>Photography</h2>
+<div class="gallery">
+<img src="img/photo1.jpg" width="1067" height="1600" alt="Rain-slicked sloping street between wooden shopfronts at dusk" loading="lazy">
+<img src="img/photo3.jpg" width="1066" height="1600" alt="Small boat moving through a narrow river gorge" loading="lazy">
+<img src="img/photo4.jpg" width="1086" height="1600" alt="Two figures standing on a rocky shore as a wave breaks" loading="lazy">
+<img src="img/photo-building.jpg" width="968" height="1600" alt="Sky seen between two tall rows of concrete columns" loading="lazy">
+</div></article>
+<article><h2>Rock Climbing</h2>
+<div class="climb">
+<figure><img src="img/climbing-group-2.jpg" width="1024" height="768" alt="Six climbers posing together in a bouldering gym" loading="lazy"></figure>
+<figure><video controls playsinline preload="metadata" poster="img/climbing-poster-v2.jpg" src="img/climbing-v2.mp4" aria-label="Video of Yamato climbing a bouldering wall"></video></figure>
+</div></article>
+<article><h2>Video Editing / Media</h2>
+<figure class="amv"><video controls playsinline preload="metadata" poster="img/amv-poster.jpg" src="img/amv.mp4" aria-label="Anime music video edit"></video>
+<figcaption>Song: "Lavender Loops" by Lazy Lewis<br>Anime: <i>Violet Evergarden: Eternity and the Auto Memory Doll</i></figcaption></figure></article>
+</section>
+</main>
+<footer><div class="wrap">Yamato Irie</div></footer>
+<script>
+function measure(){
+  const s=document.documentElement.style;
+  s.setProperty('--hh',document.querySelector('header').offsetHeight+'px');
+  const t=document.querySelector('.page:not([hidden])>.toc');
+  if(t)s.setProperty('--th',t.offsetHeight+'px');
+}
+addEventListener('resize',measure);
+function route(){
+  document.querySelectorAll('video').forEach(v=>v.pause());
+  const h=location.hash.slice(1)||'home';
+  let page=h.split('-')[0];
+  if(!document.querySelector('.page#'+CSS.escape(page)))page='home';
+  document.querySelectorAll('.page').forEach(s=>s.hidden=s.id!==page);
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  measure();
+  const t=h.includes('-')&&document.getElementById(h);
+  t?t.scrollIntoView():scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+// re-align after images load, so a direct link lands on the right section
+addEventListener('load',()=>{if(location.hash.includes('-'))route()});
+</script>
+</body>
+</html>
